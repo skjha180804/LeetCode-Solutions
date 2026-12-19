@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0435-non-overlapping-intervals](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0455-assign-cookies) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/skjha180804/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/skjha180804/LeetCode-Solutions/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/skjha180804/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/skjha180804/LeetCode-Solutions/tree/master/3903-smallest-stable-index-i) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0455-assign-cookies](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0455-assign-cookies) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/skjha180804/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Greedy
 |  |
 | ------- |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0345-reverse-vowels-of-a-string](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/skjha180804/LeetCode-Solutions/tree/master/0678-valid-parenthesis-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/skjha180804/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Dynamic Programming
 |  |
 | ------- |
